@@ -214,7 +214,7 @@ export function MeetingSidebarSlots() {
             }
             item={{
               icon: "ph:briefcase",
-              title: "AInterviewer 招聘台",
+              title: "HireCue 招聘台",
               to: "/recruitment",
             }}
           />

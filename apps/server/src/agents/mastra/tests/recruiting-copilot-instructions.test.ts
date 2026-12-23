@@ -5,7 +5,7 @@ describe("buildRecruitingCopilotInstructions", () => {
   it("keeps workspace chat generic when no record is focused", () => {
     const instructions = buildRecruitingCopilotInstructions();
 
-    expect(instructions).toContain("AInterviewer Agent");
+    expect(instructions).toContain("HireCue Agent");
     expect(instructions).not.toContain("resume-1");
   });
 
